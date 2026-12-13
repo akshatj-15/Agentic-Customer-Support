@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.key
+*.pem
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+documentation_report.docx
+InteractiveTerminalScreenshots.pdf
+ScreenshotsOutput_Demo.pdf
+
+# IDE settings
+.vscode/
+.idea/
+
+# Miscellaneous
+*.log
+*.zip
+.DS_Store
+Thumbs.db
