@@ -1,5 +1,5 @@
 # AI-Powered Customer Support Automation System
-### Assignment 2
+
 
 ---
 
